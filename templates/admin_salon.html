@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mahsa Mashhad | اطلاعات سالن</title>
+    <style>
+        body {
+            font-family: Tahoma;
+            background: #fff0f6;
+            padding: 30px;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 18px;
+        }
+        h1 {
+            color: #c04482;
+            text-align: center;
+        }
+        input, textarea {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            margin: 8px 0 16px;
+            border: 1px solid #e8a4c5;
+            border-radius: 8px;
+            font-family: Tahoma;
+        }
+        button {
+            width: 100%;
+            padding: 13px;
+            background: #c04482;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    
+        * { box-sizing: border-box; }
+        button, input, select, textarea { font: inherit; }
+        button, a { -webkit-tap-highlight-color: transparent; }
+        button, a.button, .delete {
+            display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+            min-height: 44px; padding: 11px 18px; border: 0; border-radius: 11px;
+            background: #873e5e; color: #fff; text-decoration: none; font-weight: 700;
+            cursor: pointer; transition: background .18s ease, transform .18s ease;
+        }
+        button:hover, a.button:hover, .delete:hover { background: #6d2f49; transform: translateY(-1px); }
+        a:not([style]) { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 11px 18px; margin: 6px 4px; border-radius: 11px; background: #873e5e; color: #fff; text-decoration: none; font-weight: 700; }
+        a:not([style]):hover { background: #6d2f49; }
+        input, select, textarea { max-width: 100%; font-size: 16px; }
+        @media (max-width: 600px) {
+            body { padding: 12px !important; }
+            main, .container, .card, .login { width: 100%; max-width: 100%; padding: 16px !important; }
+            h1 { font-size: 1.4rem; }
+            form { max-width: 100%; }
+            button, a.button, .delete { min-height: 46px; margin: 4px 2px; }
+            .photo { width: min(100%, 300px) !important; }
+        }
+
+
+        /* Mobile layout: fill the phone viewport; no desktop-sized fixed panels. */
+        html { width: 100%; min-height: 100%; }
+        body { width: 100%; min-width: 0; }
+        @media (max-width: 600px) {
+            html, body { overflow-x: hidden; }
+            body {
+                width: 100%; min-width: 0; min-height: 100vh;
+                padding: 10px !important; margin: 0 !important;
+                font-size: 16px;
+            }
+            .container, main, .card, .login {
+                width: 100% !important; max-width: 100% !important;
+                margin: 10px 0 !important; padding: 16px !important;
+            }
+            .login { width: 100% !important; max-width: 520px !important; }
+            h1 { font-size: 1.35rem; line-height: 1.7; }
+            h2 { font-size: 1.2rem; line-height: 1.7; }
+            form { width: 100%; max-width: 100%; }
+            input:not([type="checkbox"]):not([type="radio"]),
+            select, textarea, input[type="file"] {
+                display: block; width: 100% !important; max-width: 100% !important;
+                min-height: 48px; margin: 9px 0 14px; padding: 12px;
+                font-size: 16px !important;
+            }
+            textarea { min-height: 110px; }
+            button, a.button, .delete {
+                min-height: 48px; max-width: 100%; font-size: 16px;
+                margin: 5px 0; padding: 12px 14px;
+            }
+            .gallery { width: 100%; gap: 12px; }
+            .photo { width: 100% !important; max-width: 100% !important; }
+            .photo img { width: 100%; height: auto; }
+            a:not([style]) { max-width: 100%; }
+        }
+
+
+/* Mahsa Mashhad — visual-only polish: soft depth, floating surfaces and tactile controls */
+:root { --mahsa-ink:#583448; --mahsa-rose:#b94f7d; --mahsa-deep:#783653; --mahsa-pale:#fff7fa; --mahsa-line:#f1d8e3; }
+html { scroll-behavior:smooth; }
+body { color:var(--mahsa-ink); background:radial-gradient(ellipse at 12% 8%,#ffe4ef 0,transparent 34%),radial-gradient(ellipse at 88% 88%,#fce8f0 0,transparent 30%),#fff8fb !important; }
+::selection { background:#f3bfd3; color:#542b40; }
+h1,h2,h3 { letter-spacing:-.25px; }
+.container, main, .card, .login, .booking-form, .booking-copy, .service, .hero-art, .about-inner {
+  box-shadow:0 16px 42px rgba(111,47,78,.10),0 3px 10px rgba(111,47,78,.045);
+}
+.container, .card, .login, .booking-form, .booking-copy { border:1px solid rgba(226,170,194,.35); }
+.container, .card, .login { border-radius:24px !important; }
+button, a, .btn, .delete {
+  box-shadow:0 7px 0 rgba(91,37,62,.17),0 11px 22px rgba(132,54,91,.18) !important;
+  transition:transform .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s ease,filter .24s ease,background .24s ease !important;
+}
+button, .btn, .delete, a:not([href^="#"]) { background-image:linear-gradient(145deg,#c96d96,#914363) !important; }
+button:hover, a:hover, .btn:hover, .delete:hover {
+  transform:translateY(-4px) !important; filter:brightness(1.06);
+  box-shadow:0 10px 0 rgba(91,37,62,.13),0 17px 28px rgba(132,54,91,.22) !important;
+}
+button:active, a:active, .btn:active, .delete:active { transform:translateY(2px) scale(.985) !important; box-shadow:0 3px 0 rgba(91,37,62,.16),0 5px 12px rgba(132,54,91,.15) !important; }
+input,select,textarea { border:1px solid #ecd0dc !important; border-radius:13px !important; background:linear-gradient(180deg,#fff 0%,#fffafd 100%) !important; box-shadow:inset 0 2px 4px rgba(105,54,77,.035),0 2px 7px rgba(105,54,77,.035); transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease !important; }
+input:focus,select:focus,textarea:focus { border-color:#ce78a0 !important; box-shadow:0 0 0 4px rgba(206,120,160,.14),0 7px 18px rgba(132,54,91,.09) !important; transform:translateY(-1px); outline:none; }
+label { color:#70445b; font-weight:700; }
+header { background:linear-gradient(125deg,#d783a7,#a94c77 58%,#783653) !important; box-shadow:0 12px 30px rgba(111,47,78,.18); }
+.card, .service, .photo, .nail { transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease; }
+.card:hover, .service:hover, .photo:hover { transform:translateY(-4px); box-shadow:0 20px 42px rgba(111,47,78,.14); }
+.photo { background:#fff; border:1px solid var(--mahsa-line) !important; box-shadow:0 8px 22px rgba(111,47,78,.10); }
+.photo img, .nail img { transition:transform .45s ease,filter .35s ease; }
+.photo:hover img, .nail:hover img { transform:scale(1.035); }
+.service { border:1px solid rgba(226,170,194,.45) !important; box-shadow:0 12px 28px rgba(111,47,78,.08) !important; }
+.booking-copy { background:linear-gradient(145deg,#f9dfeb,#fff8fb) !important; }
+.booking-form { box-shadow:0 18px 45px rgba(111,47,78,.12) !important; }
+.success { text-shadow:0 3px 14px rgba(40,122,75,.12); }
+@keyframes mahsaFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
+.hero-art { animation:mahsaFloat 6s ease-in-out infinite; }
+.art-label { box-shadow:0 12px 28px rgba(85,39,61,.18) !important; }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; animation:none !important; transition:none !important; } }
+@media(max-width:600px) { .container,.card,.login,.booking-form,.booking-copy { border-radius:19px !important; } button,a,.btn,.delete { min-height:47px; } }
+
+
+/* Final contrast fix: keep every colored action button readable */
+button:not([style*="background:white"]):not([style*="background: white"]),
+.btn:not(.light), .delete, a.button,
+a:not([href^="#"]):not([style*="background:white"]):not([style*="background: white"]) {
+  color:#ffffff !important;
+  -webkit-text-fill-color:#ffffff !important;
+  font-weight:800 !important;
+  text-shadow:0 1px 1px rgba(70,24,46,.18);
+}
+button:not([style*="background:white"]):not([style*="background: white"]),
+.btn:not(.light), .delete, a.button {
+  background-color:#a94c77 !important;
+}
+.btn.light { color:#783653 !important; -webkit-text-fill-color:#783653 !important; }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>🌸 اطلاعات سالن Mahsa Mashhad</h1>
+
+    <form method="POST">
+        <label>شماره تماس</label>
+        <input type="text" name="phone" value="{{ info.phone or '' }}">
+
+        <label>آدرس سالن</label>
+        <textarea name="address">{{ info.address or '' }}</textarea>
+
+        <label>آیدی اینستاگرام</label>
+        <input type="text" name="instagram" value="{{ info.instagram or '' }}">
+
+        <label>ساعات کاری</label>
+        <input type="text" name="working_hours" value="{{ info.working_hours or '' }}">
+
+        <label>درباره سالن</label>
+        <textarea name="about">{{ info.about or '' }}</textarea>
+
+        <button type="submit">ذخیره اطلاعات</button>
+    </form>
+
+    <p style="text-align:center">
+        <a href="/admin">بازگشت به پنل مدیریت</a>
+    </p>
+</div>
+<a href="{{ url_for('home') }}" style="display:inline-block;background:#6d4960;color:white;text-decoration:none;padding:12px 20px;border-radius:10px;margin:14px 8px;">🏠 بازگشت به صفحه مشتریان</a>
+</body>
+</html>

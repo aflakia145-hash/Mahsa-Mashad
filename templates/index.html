@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahsa Mashhad</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap');
+:root{--pink:#d9789d;--deep:#873e5e;--ink:#392832;--muted:#806d76;--cream:#fff9fb;--line:#f0dce5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Vazirmatn,Tahoma,sans-serif;background:var(--cream);color:var(--ink)}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#fffafcf0;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:1.35rem;font-weight:800;color:var(--deep)}.brand small{display:block;font-size:.65rem;letter-spacing:2px;color:var(--muted);font-weight:500}.links{display:flex;gap:25px;font-size:.9rem;color:#634c58}.links a:hover{color:var(--pink)}.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--deep);color:white;padding:12px 22px;border-radius:999px;font:inherit;font-weight:600;border:0;cursor:pointer;box-shadow:0 8px 22px #873e5e25}.btn:hover{background:#6e304c}.hero{padding:70px 0 62px;background:radial-gradient(circle at 12% 20%,#f7dce7 0,transparent 30%),linear-gradient(115deg,#fff8fb,#fbeaf1)}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}.eyebrow{color:var(--pink);font-weight:700;letter-spacing:1px}.hero h1{font-size:clamp(2.3rem,5vw,4.5rem);line-height:1.3;margin:14px 0;color:#512b3d}.hero h1 span{color:var(--pink)}.hero p{color:var(--muted);line-height:2;font-size:1.05rem;max-width:520px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn.light{background:white;color:var(--deep);border:1px solid var(--line);box-shadow:none}.hero-art{min-height:420px;aspect-ratio:1.08/1;border-radius:42px 42px 24px 24px;background:linear-gradient(145deg,#edb7cb,#f9e6ed 55%,#d98ba9);position:relative;overflow:hidden;display:block;box-shadow:0 25px 55px #b96d8d30;border:1px solid #ffffffb5;padding:10px}.hero-art img{width:100%;height:100%;min-height:400px;object-fit:cover;object-position:center 48%;display:block;border-radius:34px 34px 18px 18px}.hero-art:after{content:"";position:absolute;inset:18px;border:1px solid #ffffffa8;border-radius:34px 34px 18px 18px;pointer-events:none}.art-label{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);white-space:nowrap;background:#fffdf0e8;padding:12px 22px;border-radius:30px;color:var(--deep);font-weight:800;z-index:2;box-shadow:0 8px 24px #6e304c20}
+section{padding:76px 0}.section-head{text-align:center;margin-bottom:38px}.section-head .eyebrow{font-size:.85rem}.section-head h2{font-size:2rem;margin:8px 0}.section-head p{color:var(--muted);margin:0}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{background:white;border:1px solid var(--line);padding:25px;border-radius:22px;box-shadow:0 10px 30px #6e304c08}.service .ico{width:52px;height:52px;border-radius:17px;background:#fbeaf1;display:grid;place-items:center;font-size:1.5rem}.service h3{margin:16px 0 6px}.service p{color:var(--muted);font-size:.9rem;line-height:1.9;margin:0}.gallery{background:#fff3f7}
+.nail{height:245px;min-width:0;border-radius:22px;overflow:hidden;position:relative;padding:0;color:white;font-weight:700}
+.nail img{width:100%;height:100%;object-fit:cover;display:block}
+.nail p{position:absolute;bottom:0;right:0;left:0;margin:0;padding:12px;background:rgba(0,0,0,.45);color:white}.booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:38px;align-items:start}.booking-copy{background:linear-gradient(145deg,#f7dce7,#fff3f7);padding:30px;border-radius:24px}.booking-copy h3{font-size:1.5rem;margin-top:0}.booking-copy p{line-height:2;color:var(--muted)}.booking-form{background:white;border:1px solid var(--line);padding:28px;border-radius:24px;box-shadow:0 15px 40px #6e304c0b}.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}label{font-size:.88rem;font-weight:600}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #d9789d;outline-offset:3px}input,select,textarea{width:100%;padding:13px 14px;border:1px solid #ead5df;border-radius:12px;background:#fffafd;font:inherit;color:var(--ink);outline:none}input:focus,select:focus,textarea:focus{border-color:var(--pink);box-shadow:0 0 0 3px #d9789d20}.notice{font-size:.82rem;color:var(--muted);line-height:1.8;margin:12px 0 0}.result{display:none;margin-top:16px;padding:14px;border-radius:12px;background:#f9e8ef;color:var(--deep);line-height:1.8}.about{background:#fff3f7}.about-inner{max-width:760px;margin:auto;text-align:center}.about-inner p{line-height:2.2;color:var(--muted)}footer{background:#4c2c3b;color:#fff0f6;padding:34px 0;text-align:center}footer p{color:#e8cbd8;margin:8px 0 0;font-size:.88rem}
+@media(max-width:760px){nav{height:auto;min-height:68px;flex-wrap:wrap;padding:10px 0}.brand{font-size:1.05rem}.hero-art{min-height:300px;aspect-ratio:1.05/1}.hero-art img{min-height:280px}.links{display:none}.hero{padding:45px 0}.hero-grid,.booking-grid{grid-template-columns:1fr}.hero-art{min-height:300px}.services{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,1fr)}.nail{height:190px}.fields{grid-template-columns:1fr}section{padding:56px 0}}
+@media(max-width:480px){ #gallery-lightbox{padding:10px!important}#gallery-lightbox-image{max-width:100%!important;max-height:82vh!important}.art-label{font-size:.8rem;padding:10px 14px}.btn{min-height:44px}}
+
+/* Mahsa Mashhad — visual-only polish: soft depth, floating surfaces and tactile controls */
+:root { --mahsa-ink:#583448; --mahsa-rose:#b94f7d; --mahsa-deep:#783653; --mahsa-pale:#fff7fa; --mahsa-line:#f1d8e3; }
+html { scroll-behavior:smooth; }
+body { color:var(--mahsa-ink); background:radial-gradient(ellipse at 12% 8%,#ffe4ef 0,transparent 34%),radial-gradient(ellipse at 88% 88%,#fce8f0 0,transparent 30%),#fff8fb !important; }
+::selection { background:#f3bfd3; color:#542b40; }
+h1,h2,h3 { letter-spacing:-.25px; }
+.container, main, .card, .login, .booking-form, .booking-copy, .service, .hero-art, .about-inner {
+  box-shadow:0 16px 42px rgba(111,47,78,.10),0 3px 10px rgba(111,47,78,.045);
+}
+.container, .card, .login, .booking-form, .booking-copy { border:1px solid rgba(226,170,194,.35); }
+.container, .card, .login { border-radius:24px !important; }
+button, a, .btn, .delete {
+  box-shadow:0 7px 0 rgba(91,37,62,.17),0 11px 22px rgba(132,54,91,.18) !important;
+  transition:transform .24s cubic-bezier(.2,.8,.2,1),box-shadow .24s ease,filter .24s ease,background .24s ease !important;
+}
+button, .btn, .delete, a:not([href^="#"]) { background-image:linear-gradient(145deg,#c96d96,#914363) !important; }
+button:hover, a:hover, .btn:hover, .delete:hover {
+  transform:translateY(-4px) !important; filter:brightness(1.06);
+  box-shadow:0 10px 0 rgba(91,37,62,.13),0 17px 28px rgba(132,54,91,.22) !important;
+}
+button:active, a:active, .btn:active, .delete:active { transform:translateY(2px) scale(.985) !important; box-shadow:0 3px 0 rgba(91,37,62,.16),0 5px 12px rgba(132,54,91,.15) !important; }
+input,select,textarea { border:1px solid #ecd0dc !important; border-radius:13px !important; background:linear-gradient(180deg,#fff 0%,#fffafd 100%) !important; box-shadow:inset 0 2px 4px rgba(105,54,77,.035),0 2px 7px rgba(105,54,77,.035); transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease !important; }
+input:focus,select:focus,textarea:focus { border-color:#ce78a0 !important; box-shadow:0 0 0 4px rgba(206,120,160,.14),0 7px 18px rgba(132,54,91,.09) !important; transform:translateY(-1px); outline:none; }
+label { color:#70445b; font-weight:700; }
+header { background:linear-gradient(125deg,#d783a7,#a94c77 58%,#783653) !important; box-shadow:0 12px 30px rgba(111,47,78,.18); }
+.card, .service, .photo, .nail { transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease; }
+.card:hover, .service:hover, .photo:hover { transform:translateY(-4px); box-shadow:0 20px 42px rgba(111,47,78,.14); }
+.photo { background:#fff; border:1px solid var(--mahsa-line) !important; box-shadow:0 8px 22px rgba(111,47,78,.10); }
+.photo img, .nail img { transition:transform .45s ease,filter .35s ease; }
+.photo:hover img, .nail:hover img { transform:scale(1.035); }
+.service { border:1px solid rgba(226,170,194,.45) !important; box-shadow:0 12px 28px rgba(111,47,78,.08) !important; }
+.booking-copy { background:linear-gradient(145deg,#f9dfeb,#fff8fb) !important; }
+.booking-form { box-shadow:0 18px 45px rgba(111,47,78,.12) !important; }
+.success { text-shadow:0 3px 14px rgba(40,122,75,.12); }
+@keyframes mahsaFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
+.hero-art { animation:mahsaFloat 6s ease-in-out infinite; }
+.art-label { box-shadow:0 12px 28px rgba(85,39,61,.18) !important; }
+@media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; animation:none !important; transition:none !important; } }
+@media(max-width:600px) { .container,.card,.login,.booking-form,.booking-copy { border-radius:19px !important; } button,a,.btn,.delete { min-height:47px; } }
+
+
+/* Final contrast fix: keep every colored action button readable */
+button:not([style*="background:white"]):not([style*="background: white"]),
+.btn:not(.light), .delete, a.button,
+a:not([href^="#"]):not([style*="background:white"]):not([style*="background: white"]) {
+  color:#ffffff !important;
+  -webkit-text-fill-color:#ffffff !important;
+  font-weight:800 !important;
+  text-shadow:0 1px 1px rgba(70,24,46,.18);
+}
+button:not([style*="background:white"]):not([style*="background: white"]),
+.btn:not(.light), .delete, a.button {
+  background-color:#a94c77 !important;
+}
+.btn.light { color:#783653 !important; -webkit-text-fill-color:#783653 !important; }
+
+/* اصلاح نهایی رنگ لینک‌ها و دکمه‌های صفحه اصلی */
+nav .links a {
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  padding:10px 15px !important;
+  border-radius:999px !important;
+  color:#ffffff !important;
+  -webkit-text-fill-color:#ffffff !important;
+  background:linear-gradient(145deg,#c96d96,#914363) !important;
+  font-weight:800 !important;
+  box-shadow:0 6px 0 rgba(91,37,62,.16),0 10px 20px rgba(132,54,91,.16) !important;
+  transition:transform .24s ease,box-shadow .24s ease,filter .24s ease !important;
+}
+nav .links a:hover {
+  color:#ffffff !important;
+  -webkit-text-fill-color:#ffffff !important;
+  transform:translateY(-3px) !important;
+  filter:brightness(1.07) !important;
+  box-shadow:0 9px 0 rgba(91,37,62,.12),0 15px 25px rgba(132,54,91,.22) !important;
+}
+nav > .wrap > nav > a.btn,
+nav a.btn,
+.hero-actions a.btn,
+#about a.btn,
+#bookingForm button.btn {
+  color:#ffffff !important;
+  -webkit-text-fill-color:#ffffff !important;
+  background:linear-gradient(145deg,#d783a7,#914363) !important;
+  font-weight:800 !important;
+  text-shadow:0 1px 1px rgba(70,24,46,.18) !important;
+}
+nav a.btn.light,
+.hero-actions a.btn.light {
+  color:#ffffff !important;
+  -webkit-text-fill-color:#ffffff !important;
+  background:linear-gradient(145deg,#c96d96,#914363) !important;
+  border:1px solid rgba(255,255,255,.35) !important;
+  box-shadow:0 7px 0 rgba(91,37,62,.16),0 11px 22px rgba(132,54,91,.18) !important;
+}
+/* نام برند عمداً به شکل لوگو باقی می‌ماند و دکمه نمی‌شود */
+nav a.brand { color:#512b3d !important; -webkit-text-fill-color:#512b3d !important; background:transparent !important; box-shadow:none !important; }
+@media(max-width:760px) { nav .links a { padding:8px 11px !important; font-size:.82rem !important; } }
+
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#">Mahsa Mashhad</a>
+<div class="links"><a href="#services">خدمات</a><a href="#gallery">نمونه‌کارها</a><a href="#about">درباره ما</a><a href="#booking">رزرو نوبت</a></div>
+<a class="btn" href="#booking">رزرو نوبت</a>
+<a class="btn light" href="{{ url_for('admin_login') }}">ورود مدیر</a>
+</nav></div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">زیبایی در جزئیات است</div><h1>زیبایی دستانت،<br><span>امضای توست.</span></h1><p>به استودیو ناخن مهسا خوش آمدی؛ جایی برای تجربه‌ی طراحی‌های ظریف، خدمات حرفه‌ای و رسیدگی باحوصله به زیبایی دستانت.</p><div class="hero-actions"><a class="btn" href="#booking">همین حالا نوبت بگیر</a><a class="btn light" href="#gallery">دیدن نمونه‌کارها</a></div></div>
+<div class="hero-art"><img src="{{ url_for('static', filename='hero-mahsa.webp') }}" alt="طراحی ناخن لوکس با گل رز و رنگ‌های صورتی و زرشکی"><div class="art-label">Mahsa Mashhad</div></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">خدمات ما</div><h2>زیبایی، با سلیقه‌ی تو</h2><p>برای هر سلیقه، یک انتخاب زیبا داریم.</p></div>
+<div class="services">
+{% for service in services %}
+<article class="service">
+    <div class="ico">💅</div>
+    <h3>{{ service.name }}</h3>
+    <p>{{ service.description or '' }}</p>
+    <p><strong>قیمت: {{ "{:,}".format(service.price) }} تومان</strong></p>
+</article>
+{% else %}
+<p>هنوز خدمتی ثبت نشده است.</p>
+{% endfor %}
+</div></div></section>
+<section id="gallery" class="gallery"><div class="wrap"><div class="section-head"><div class="eyebrow">گالری</div><h2>نمونه‌کارهای مهسا</h2><p>این بخش با عکس‌های واقعی نمونه‌کارهای سالن تکمیل می‌شود.</p></div>
+<div class="gallery-grid">
+    {% for photo in photos %}
+    <div class="nail">
+        <img src="{{ url_for('uploaded_file', filename=photo.filename) }}" alt="{{ photo.description or 'نمونه‌کار ناخن' }}" onclick="openGalleryImage(this)" style="cursor:zoom-in">
+        {% if photo.description %}
+        <p>{{ photo.description }}</p>
+        {% endif %}
+    </div>
+    {% else %}
+    <p>هنوز نمونه‌کاری ثبت نشده است.</p>
+    {% endfor %}
+</div>
+</div>
+</section>
+<section id="booking"><div class="wrap"><div class="section-head"><div class="eyebrow">رزرو آنلاین</div><h2>نوبتت رو ثبت کن</h2><p>اطلاعاتت رو وارد کن تا درخواست رزرو آماده بشه.</p></div>
+<div class="booking-grid"><div class="booking-copy"><h3>یک وقت برای خودت</h3><p>برای دریافت خدمات، فرم رزرو را تکمیل کن. پس از اتصال سایت به سیستم رزرو یا پیام‌رسان سالن، درخواست‌ها برای تأیید نهایی ارسال می‌شوند.</p><p><strong>Mahsa Mashhad</strong><br>{% if info %}
+{% if info.phone %}
+شماره تماس: {{ info.phone }}<br>
+{% endif %}
+{% if info.address %}
+آدرس سالن: {{ info.address }}<br>
+{% endif %}
+{% if info.instagram %}
+اینستاگرام: {{ info.instagram }}<br>
+{% endif %}
+{% if info.working_hours %}
+ساعت کاری: {{ info.working_hours }}<br>
+{% endif %}
+{% endif %}
+</p></p></div>
+<form class="booking-form" id="bookingForm" action="{{ url_for('booking') }}" method="POST"><div class="fields">
+<div class="field"><label for="customer">نام و نام خانوادگی</label><input id="customer" name="customer" required placeholder="نام شما"></div>
+<div class="field"><label for="phone">شماره تماس</label><input id="phone" name="phone" required inputmode="tel" placeholder="مثلاً 09xxxxxxxxx"></div>
+<div class="field"><label for="service">نوع خدمات</label><select id="service" name="service" required><option value="">انتخاب خدمات</option><option>کاشت ناخن</option><option>ترمیم ناخن</option><option>ژلیش</option><option>طراحی ناخن</option></select></div>
+<div class="field"><label for="date">تاریخ پیشنهادی</label><input id="date" name="date" type="date" required></div>
+<div class="field full"><label for="time">ساعت پیشنهادی</label><select id="time" name="time" required><option value="">انتخاب ساعت</option><option>۱۰:۰۰ تا ۱۲:۰۰</option><option>۱۲:۰۰ تا ۱۴:۰۰</option><option>۱۴:۰۰ تا ۱۶:۰۰</option><option>۱۶:۰۰ تا ۱۸:۰۰</option><option>۱۸:۰۰ تا ۲۰:۰۰</option></select></div>
+<div class="field full"><label for="note">توضیحات (اختیاری)</label><textarea id="note" rows="3" placeholder="اگر توضیحی داری بنویس..."></textarea></div>
+<div class="field full"><button class="btn" type="submit">ثبت درخواست رزرو</button></div>
+</div><div class="result" id="result" role="status"></div><p class="notice">توجه: این نسخه نمایشی است؛ هنوز به تقویم یا سامانه ارسال پیام متصل نیست و زمان انتخابی را قطعی نمی‌کند.</p></form>
+</div></div></section>
+<section id="about" class="about"><div class="wrap about-inner"><div class="eyebrow">درباره استودیو</div><h2>زیبایی همراه با ظرافت و دقت</h2><p>{% if info and info.about %}
+{{ info.about }}
+{% else %}
+در استودیو ناخن مهسا تلاش می‌کنیم تجربه‌ای دلنشین و آرامش‌بخش داشته باشی.
+{% endif %}</p><a class="btn" href="#booking">رزرو نوبت</a></div></section>
+</main>
+<footer><div class="wrap"><strong>Mahsa Mashhad</strong><p>{% if info %}
+{% if info.phone %}
+شماره تماس: {{ info.phone }}<br>
+{% endif %}
+{% if info.address %}
+آدرس سالن: {{ info.address }}<br>
+{% endif %}
+{% if info.instagram %}
+اینستاگرام: {{ info.instagram }}<br>
+{% endif %}
+{% if info.working_hours %}
+ساعت کاری: {{ info.working_hours }}
+{% endif %}
+{% endif %}</p><p>© تمامی حقوق برای استودیو مهسا محفوظ است.</p></div></footer>
+<script>
+const form=document.getElementById('bookingForm');
+const dateInput=document.getElementById('date');
+const today=new Date();const localDate=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+dateInput.min=localDate;
+
+</script>
+<div id="gallery-lightbox" onclick="closeGalleryImage()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.9);z-index:9999;align-items:center;justify-content:center;padding:20px;cursor:zoom-out">
+
+    <button type="button" onclick="event.stopPropagation();closeGalleryImage()" aria-label="بستن عکس" style="position:absolute;top:15px;right:20px;width:44px;height:44px;border:0;border-radius:50%;background:white;color:#333;font-size:30px;cursor:pointer;z-index:2">×</button>
+
+    <img id="gallery-lightbox-image" src="" alt="نمونه‌کار ناخن" onclick="event.stopPropagation()" style="max-width:95%;max-height:90vh;object-fit:contain;border-radius:12px">
+
+</div>
+
+<script>
+function openGalleryImage(img) {
+    document.getElementById('gallery-lightbox-image').src = img.src;
+    document.getElementById('gallery-lightbox').style.display = 'flex';
+}
+
+function closeGalleryImage() {
+    document.getElementById('gallery-lightbox').style.display = 'none';
+}
+</script>
+</body></html>
